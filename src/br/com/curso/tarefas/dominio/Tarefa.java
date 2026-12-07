@@ -48,6 +48,10 @@ public abstract class Tarefa implements Priorizavel {
         return descricao;
     }
 
+    public LocalDate obterDataLimite() {
+        return dataLimite;
+    }
+
     public int obterEstimativaHoras() {
         return estimativaHoras;
     }
