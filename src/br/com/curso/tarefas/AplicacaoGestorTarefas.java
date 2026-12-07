@@ -233,7 +233,8 @@ public class AplicacaoGestorTarefas {
                     "Próxima tarefa: " + prioritaria.obterTitulo());
         }
         System.out.println();
-
+        
+        System.out.println("Tarefas pendentes: " + gestor.contarPendentes());
         gestor.iniciarTarefasPendentes();
         gestor.exibirResumo();
     }
