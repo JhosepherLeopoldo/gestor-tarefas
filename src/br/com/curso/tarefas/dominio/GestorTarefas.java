@@ -47,6 +47,18 @@ public class GestorTarefas {
         }
     }
 
+    public int contarPendentes() {
+        int quantidade = 0;
+
+        for (Tarefa tarefa : tarefas) {
+            if (tarefa.estaPendente()) {
+                quantidade++;
+            }
+        }
+
+        return quantidade;
+    }
+
     public Tarefa buscarMaiorPrioridade() {
         if (tarefas.size() == 0) {
             return null;
